@@ -20,7 +20,7 @@ In this 9-minute walkthrough, you'll learn how to build a real-world chatbot tha
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/langflow-apartment-manager-bot-source-files.git
+   git clone https://github.com/dyram/langflow-apartment-manager-bot-source-files.git
    cd langflow-apartment-manager-bot-source-files
    ````
 
@@ -39,7 +39,7 @@ In this 9-minute walkthrough, you'll learn how to build a real-world chatbot tha
 
 4. **Connect with Langflow**
 
-   * Use the `prompt.txt` file in your Langflow project.
+   * Use the `prompt.md` file in your Langflow project.
    * Configure the Webhook and API Request components to point to your Express server endpoints.
    * Run your Langflow flow and test it via Telegram.
 
@@ -56,8 +56,7 @@ In this 9-minute walkthrough, you'll learn how to build a real-world chatbot tha
 
 ## 📺 Watch the Tutorial
 
-🎥 **YouTube:** [Build an Apartment Manager Bot with Langflow & Telegram – 9-Minute Tutorial #Langflow](#)
-*(Add your video link once published)*
+🎥 **YouTube:** [Build an Apartment Manager Bot with Langflow & Telegram – 9-Minute Tutorial #Langflow](https://www.youtube.com/watch?v=zjhb0oqXjxU)
 
 ---
 
